@@ -1,0 +1,57 @@
+export const SEED_TRANSACTIONS = [
+  { id: 1,  date: "2025-04-01", description: "Freelance Payment – Prozenix",      amount: 85000, category: "Freelance", type: "income"  },
+  { id: 2,  date: "2025-04-02", description: "AWS EC2 Instance",                   amount: 3200,  category: "Cloud",     type: "expense" },
+  { id: 3,  date: "2025-04-03", description: "Client Project – MERN Stack",        amount: 45000, category: "Freelance", type: "income"  },
+  { id: 4,  date: "2025-04-05", description: "Hostinger Hosting Plan",             amount: 2100,  category: "Hosting",   type: "expense" },
+  { id: 5,  date: "2025-04-06", description: "Student Project – MCA",              amount: 12000, category: "Projects",  type: "income"  },
+  { id: 6,  date: "2025-04-07", description: "Figma Pro Subscription",             amount: 1500,  category: "Software",  type: "expense" },
+  { id: 7,  date: "2025-04-08", description: "React Course – Udemy",               amount: 999,   category: "Education", type: "expense" },
+  { id: 8,  date: "2025-04-10", description: "Student Project – BCA",              amount: 8000,  category: "Projects",  type: "income"  },
+  { id: 9,  date: "2025-04-12", description: "Domain Names (×3)",                  amount: 1800,  category: "Hosting",   type: "expense" },
+  { id: 10, date: "2025-04-13", description: "Flask API Project",                  amount: 22000, category: "Freelance", type: "income"  },
+  { id: 11, date: "2025-04-14", description: "VS Code Extensions",                 amount: 600,   category: "Software",  type: "expense" },
+  { id: 12, date: "2025-04-15", description: "Student Project – PHP",              amount: 9500,  category: "Projects",  type: "income"  },
+  { id: 13, date: "2025-04-16", description: "Canva Pro",                          amount: 800,   category: "Software",  type: "expense" },
+  { id: 14, date: "2025-04-18", description: "Postman Team Plan",                  amount: 1200,  category: "Software",  type: "expense" },
+  { id: 15, date: "2025-04-20", description: "E-Commerce Client Build",            amount: 60000, category: "Freelance", type: "income"  },
+  { id: 16, date: "2025-04-21", description: "Google Cloud Credits",               amount: 2800,  category: "Cloud",     type: "expense" },
+  { id: 17, date: "2025-04-22", description: "Student Project – React",            amount: 7500,  category: "Projects",  type: "income"  },
+  { id: 18, date: "2025-04-23", description: "Internet Bill",                      amount: 1299,  category: "Utilities", type: "expense" },
+  { id: 19, date: "2025-04-25", description: "YouTube Premium",                    amount: 189,   category: "Utilities", type: "expense" },
+  { id: 20, date: "2025-04-28", description: "Flask + MySQL Project",              amount: 18000, category: "Freelance", type: "income"  },
+  { id: 21, date: "2025-03-05", description: "Client Consultation",                amount: 15000, category: "Freelance", type: "income"  },
+  { id: 22, date: "2025-03-08", description: "VPS Server – DigitalOcean",          amount: 3500,  category: "Cloud",     type: "expense" },
+  { id: 23, date: "2025-03-10", description: "Student Project – Django",           amount: 11000, category: "Projects",  type: "income"  },
+  { id: 24, date: "2025-03-15", description: "MongoDB Atlas Plan",                 amount: 2200,  category: "Cloud",     type: "expense" },
+  { id: 25, date: "2025-03-20", description: "Tailwind UI License",                amount: 3500,  category: "Software",  type: "expense" },
+  { id: 26, date: "2025-03-25", description: "Prozenix Client – Portal",           amount: 55000, category: "Freelance", type: "income"  },
+  { id: 27, date: "2025-02-10", description: "MERN Project Advance",               amount: 30000, category: "Freelance", type: "income"  },
+  { id: 28, date: "2025-02-15", description: "Namecheap Domains",                  amount: 2400,  category: "Hosting",   type: "expense" },
+  { id: 29, date: "2025-02-20", description: "Student Projects Bundle",            amount: 25000, category: "Projects",  type: "income"  },
+  { id: 30, date: "2025-02-25", description: "Adobe XD Subscription",              amount: 1700,  category: "Software",  type: "expense" },
+  { id: 31, date: "2025-01-12", description: "Prozenix Kickoff Payment",           amount: 40000, category: "Freelance", type: "income"  },
+  { id: 32, date: "2025-01-18", description: "Tailwind CSS Pro Plugin",            amount: 3500,  category: "Software",  type: "expense" },
+  { id: 33, date: "2025-01-22", description: "Student Project – Vue.js",           amount: 7000,  category: "Projects",  type: "income"  },
+];
+
+export const TREND_DATA = [
+  { month: "Oct", income: 95000,  expenses: 22000, balance: 73000  },
+  { month: "Nov", income: 112000, expenses: 18500, balance: 93500  },
+  { month: "Dec", income: 78000,  expenses: 31000, balance: 47000  },
+  { month: "Jan", income: 135000, expenses: 25000, balance: 110000 },
+  { month: "Feb", income: 55000,  expenses: 16100, balance: 38900  },
+  { month: "Mar", income: 81000,  expenses: 21700, balance: 59300  },
+  { month: "Apr", income: 267000, expenses: 16487, balance: 250513 },
+];
+
+export const CATEGORY_COLORS = {
+  Freelance: "#f59e0b",
+  Projects:  "#10b981",
+  Cloud:     "#3b82f6",
+  Software:  "#8b5cf6",
+  Hosting:   "#06b6d4",
+  Education: "#f97316",
+  Utilities: "#64748b",
+};
+
+export const ALL_CATEGORIES = Object.keys(CATEGORY_COLORS);
